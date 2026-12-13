@@ -2,7 +2,7 @@
 
 A React weather app that shows current weather for any city.
 
-**Live:** https://your-site.netlify.app
+**Live:** https://silly-sorbet-3363ba.netlify.app/
 
 ## Features
 - Search weather by city name
